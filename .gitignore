@@ -1,0 +1,27 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment Variables
+.env
+backend/.env
+client/.env
+
+# Build & Logs
+logs/
+*.log
+
+# Database Data
+backend/mysql_data/
+mysql_data/
+
+# Optional: Large Media Files (if you don't want to track them)
+# *.png
+# *.jpg
+
+# Heap Dumps & Large Files
+*.hprof

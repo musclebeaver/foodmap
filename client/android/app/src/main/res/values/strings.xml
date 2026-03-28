@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="naver_client_id">OWDarU7EsF7Qh6dNU06J</string>
+    <string name="naver_client_secret">your_naver_login_secret</string>
+    <string name="naver_client_name">foodmap</string>
+    <string name="kakao_native_key">8990db6990d3c759ea67cc66385506cf</string>
+    <string name="kakao_scheme">kakao8990db6990d3c759ea67cc66385506cf</string>
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+</resources>
